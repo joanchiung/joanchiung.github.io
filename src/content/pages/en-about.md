@@ -47,10 +47,10 @@ The writing here focuses on:
 ### Skills
 
 <div class="ascii-tree">
-✦ Claude ✦<br>
+✦ MCP ✦<br>
 ✦ Figma · ChatGPT ✦<br>
-✦ React · Illustrator · Next.js ✦<br>
-✦ TypeScript · Photoshop ✦<br>
+✦ React · Claude Code · Next.js ✦<br>
+✦ TypeScript · AI Agents ✦<br>
 ‖<br>
 ‖<br>
 _____________
