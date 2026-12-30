@@ -16,7 +16,7 @@ thumb: /time-worth/thumb.webp
 
 <figure class="shot">
   <a class="shot-img" href="/time-worth/" target="_blank" rel="noopener"><img src="/time-worth/cover.webp" alt="一寸光陰的畫面：一天分成工作、通勤、吃飯、睡覺、自由時間五塊" width="1400" height="594" /></a>
-  <a class="btn" href="/time-worth/" target="_blank" rel="noopener">算算看 ↗</a>
+  <a class="btn" href="/time-worth/" target="_blank" rel="noopener">試算 ↗</a>
 </figure>
 
 ## 先有價格，才好決定要換什麼

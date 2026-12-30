@@ -709,8 +709,8 @@ a.work-card:hover {
 }
 
 /* Linked screenshot + call-to-action button in articles */
-.article .shot { margin: 2rem 0 2.5rem; text-align: center; }
+.article .shot { margin: 2rem 0 2.5rem; }
 .article .shot-img { display: block; text-decoration: none; }
 .article .shot img { display: block; width: 100%; height: auto; border-radius: 16px; transition: box-shadow .18s, transform .18s; }
 .article .shot-img:hover img { box-shadow: rgba(0, 0, 0, .12) 0 16px 40px -8px; transform: translateY(-2px); }
-.article .shot .btn { margin-top: 1.25rem; padding: .85rem 2.5rem; font-size: 1.1rem; }
+.article .shot .btn { margin-top: 1rem; padding: .5rem 1.2rem; font-size: .95rem; }
