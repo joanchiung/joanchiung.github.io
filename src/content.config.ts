@@ -26,6 +26,8 @@ const projects = defineCollection({
     tech: z.array(z.string()).default([]),
     repo: z.string().optional(),          // GitHub repo link
     demo: z.string().optional(),          // live demo link
+    image: z.string().optional(),         // cover, path in public/
+    post: z.string().optional(),          // slug of a related article (same language)
     status: z.string().optional(),        // e.g. "repo in progress"; shown as a tag when set
     order: z.number().default(0),          // higher first
     lang: z.enum(['zh', 'en']).default('zh'),

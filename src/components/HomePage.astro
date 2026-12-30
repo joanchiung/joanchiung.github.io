@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 import { getWriting, fmtDate, slugOf } from '../lib/writing';
 import { useT, base as localeBase, resume, type Locale } from '../i18n/ui';
 import { home } from '../i18n/home';
@@ -21,6 +22,10 @@ if (featured.length === 0) {
   featured = (await getWriting(lang === 'en' ? 'zh' : 'en', isDev)).featured;
 }
 const previewPosts = featured.slice(0, 4);
+
+const projects = (await getCollection('projects'))
+  .filter((p) => p.data.lang === lang && (isDev || !p.data.draft))
+  .sort((a, b) => b.data.order - a.data.order);
 ---
 <Base title={c.metaTitle} description={c.metaDescription} lang={lang} page="home" bleed>
   <section class="home-hero">
@@ -38,7 +43,31 @@ const previewPosts = featured.slice(0, 4);
 
   <div class="home-sheet">
     <div class="sheet-inner">
+      {projects.length > 0 && (
+        <section class="work">
+          <div class="eyebrow">{c.projectEyebrow}</div>
+          <div class="work-grid work-grid-projects">
+            {projects.map((p) => (
+              <div class="work-card">
+                {p.data.image && <img class="wc-cover" src={p.data.image} width="1400" height="666" alt="" />}
+                <div class="wc-head"><span class="wc-title">{p.data.title}</span></div>
+                <p class="wc-desc">{p.data.description}</p>
+                <p class="wc-meta">{p.data.tech.join(' / ')}</p>
+                {(p.data.demo || p.data.post || p.data.repo) && (
+                  <p class="wc-links">
+                    {p.data.demo && <a href={p.data.demo}>{t('project.demo')}</a>}
+                    {p.data.post && <a href={`${b}/writing/${p.data.post}/`}>{t('project.post')}</a>}
+                    {p.data.repo && <a href={p.data.repo} target="_blank" rel="noopener">{t('project.repo')}</a>}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section class="work">
+        <div class="eyebrow">{c.workEyebrow}</div>
         <div class="work-grid">
           {previewPosts.map((p) => (
             <a class="work-card" href={`${b}/writing/${slugOf(p)}/`}>

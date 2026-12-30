@@ -40,6 +40,10 @@ export const ui = {
     'post.prev': '← 上一篇',
     'post.next': '下一篇 →',
 
+    'project.demo': '打開作品',
+    'project.post': '看怎麼做的',
+    'project.repo': '原始碼',
+
     'about.back': '← 回首頁',
 
     'notFound.title': '找不到這個頁面',
@@ -70,6 +74,10 @@ export const ui = {
 
     'post.prev': '← Previous',
     'post.next': 'Next →',
+
+    'project.demo': 'Open',
+    'project.post': 'How it was built',
+    'project.repo': 'Source',
 
     'about.back': '← Home',
 

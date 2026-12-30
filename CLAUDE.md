@@ -8,7 +8,7 @@ Joan Chang 的個人網站。Astro 靜態站，部署在 GitHub Pages（`joanchi
 ## 網站結構
 
 - **nav**：首頁 / 關於我 / 文章 ＋ 語言 dropdown（獨立，右上）＋ 深淺色 toggle
-- **`/`**：兩層 hero（姓名＋定位＋一句 hook，粉膚漸層 sticky 底 + sheet 滑上）→ 精選文章卡 → 履歷卡。結構在 `HomePage.astro`，文案在 `src/i18n/home.ts`。
+- **`/`**：兩層 hero（姓名＋定位＋一句 hook，粉膚漸層 sticky 底 + sheet 滑上）→ 作品卡 → 精選文章卡 → 履歷卡。結構在 `HomePage.astro`，文案在 `src/i18n/home.ts`。
 - **`/about/`**：`AboutPage.astro` + `src/content/pages/{zh,en}-about.md`
 - **`/writing/`**：精選卡（`featured: true`，`order` 越大越前）+ 全部時間軸，每頁 10 篇；第 2 頁起 `/writing/page/N/`。單篇 `/writing/<slug>/`，底部上一篇／下一篇（依日期）。共用邏輯在 `src/lib/writing.ts` + `src/components/WritingList.astro`。
   - 公開網址 slug 會拿掉檔名的語言前綴：`zh-balance-sheet.md` → `/writing/balance-sheet/`（`slugOf()`）。zh／en 同 slug 時，單篇的語言切換可直接互跳。
@@ -46,7 +46,9 @@ Markdown 的 SmartyPants 已關閉（`astro.config.mjs`）：引號、破折號�
 
 ## 作品集合
 
-`src/content/projects/`（schema 見 `content.config.ts`）。目前首頁沒有讀這個集合（作品區暫時只放精選文章）；要恢復作品卡再把 `HomePage.astro` 的 projects 區塊接回來。
+`src/content/projects/`（schema 見 `content.config.ts`）。首頁作品卡讀這個集合，`order` 越大越前，第一張佔滿一列；檔名 `{zh,en}-<slug>.md`。`post` 填相關文章的 slug。
+
+`public/time-worth/index.html` 是 `joanchiung/time-worth` 的 `dist/time-worth.html`，那邊改版後要重新複製過來。
 
 ## 開發
 

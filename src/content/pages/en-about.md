@@ -1,6 +1,6 @@
 ---
 title: About
-description: Frontend engineer building bank-grade crypto custody and fintech systems. 11 years in brand and UX/UI design before the switch.
+description: Frontend engineer building interfaces for complex enterprise systems. 11 years in brand and UX/UI design before the switch.
 lang: en
 ---
 
@@ -29,6 +29,7 @@ The writing here focuses on:
 ### Working with AI
 
 - Working out a clear blueprint and reasoning backward from the end goal to something workable
+- Building with Claude Code and Figma MCP: write down the rules and how the result will be checked, then let the AI start
 - Letting it systematize the repetitive, easy-to-lose-track-of parts of life, trading memory for data on things like bookkeeping and the annual budget
 
 </div>
