@@ -15,8 +15,8 @@ People like to say time is priceless. But when I'm weighing up what something co
 That's why I built [Time Worth](/time-worth/) (the site is in Chinese). It's a web page with three boxes to fill in: your income, your working hours and your commute. It works out roughly what an hour of your time is worth, and you can then hold that up against the things you want to buy or do.
 
 <figure class="shot">
-  <a href="/time-worth/"><img src="/time-worth/cover.webp" alt="Time Worth screenshot: a day split into work, commuting, meals, sleep and free time" width="1400" height="594" /></a>
-  <figcaption><a href="/time-worth/">Fill in three boxes and see what your hour is worth (in Chinese) →</a></figcaption>
+  <a class="shot-img" href="/time-worth/" target="_blank" rel="noopener"><img src="/time-worth/cover.webp" alt="Time Worth screenshot: a day split into work, commuting, meals, sleep and free time" width="1400" height="594" /></a>
+  <a class="btn" href="/time-worth/" target="_blank" rel="noopener">Work out what your hour is worth ↗</a>
 </figure>
 
 ## Know the price first, then decide what to trade it for
