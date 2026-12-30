@@ -41,7 +41,8 @@ const previewPosts = featured.slice(0, 4);
       <section class="work">
         <div class="work-grid">
           {previewPosts.map((p) => (
-            <a class="work-card" href={`${b}/writing/${slugOf(p)}/`}>
+            <a class:list={['work-card', p.data.thumb && 'has-thumb']} href={`${b}/writing/${slugOf(p)}/`}>
+              {p.data.thumb && <img class="wc-thumb" src={p.data.thumb} alt="" width="400" height="400" />}
               <div class="wc-head">
                 <span class="wc-title">{p.data.title}</span>
               </div>

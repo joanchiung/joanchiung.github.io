@@ -7,11 +7,17 @@ lang: zh
 draft: false
 featured: true
 order: 50
+thumb: /time-worth/thumb.webp
 ---
 
 很多人會說時間是無價的，但當我要思考一件事的成本、效率，或值不值得做的時候，就必須先把自己量化，沒辦法用「無價」帶過。知道一小時值多少，才能去評估現在做的選擇，是不是機會成本裡最好的那一個。
 
 這就是我做「[一寸光陰](/time-worth/)」的初衷。它是一個填三格就能用的網頁：輸入收入、工時、通勤，算出一小時大概多少錢，再拿它去量想買的東西、想做的事。
+
+<figure class="shot">
+  <a href="/time-worth/"><img src="/time-worth/cover.webp" alt="一寸光陰的畫面：一天分成工作、通勤、吃飯、睡覺、自由時間五塊" width="1400" height="594" /></a>
+  <figcaption><a href="/time-worth/">填三格，看看自己的一小時值多少 →</a></figcaption>
+</figure>
 
 ## 先有價格，才好決定要換什麼
 

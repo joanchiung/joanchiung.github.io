@@ -432,6 +432,10 @@ a.work-card:hover {
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) a.work-card:hover { box-shadow: rgba(0, 0, 0, .55) 0 16px 40px -8px; }
 }
+.work-card.has-thumb { display: block; }
+.has-thumb .wc-desc { margin-top: .4rem; }
+.has-thumb .wc-meta { margin-top: .55rem; }
+.wc-thumb { float: right; width: 112px; height: 112px; object-fit: cover; border-radius: 14px; margin: 0 0 .5rem 1rem; }
 .wc-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .wc-title { font-weight: 500; font-size: 1.02rem; color: var(--ink-slate); line-height: 1.35; }
 .wc-desc { margin: 0; font-size: .88rem; color: var(--slate-anchor); line-height: 1.6; }
@@ -703,3 +707,10 @@ a.work-card:hover {
   line-height: 1.6;
   margin: 0 0 2rem;
 }
+
+/* Linked screenshot in articles */
+.article .shot { margin: 2rem 0; }
+.article .shot a { display: block; text-decoration: none; }
+.article .shot img { display: block; width: 100%; height: auto; border-radius: 16px; transition: box-shadow .18s, transform .18s; }
+.article .shot a:hover img { box-shadow: rgba(0, 0, 0, .12) 0 16px 40px -8px; transform: translateY(-2px); }
+.article .shot figcaption { font-size: .88rem; margin-top: .75rem; }

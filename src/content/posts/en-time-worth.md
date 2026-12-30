@@ -7,11 +7,17 @@ lang: en
 draft: false
 featured: true
 order: 50
+thumb: /time-worth/thumb.webp
 ---
 
 People like to say time is priceless. But when I'm weighing up what something costs, how efficient it is, or whether it's worth doing at all, I have to put a number on myself first, and "priceless" doesn't get me very far. Once I know roughly what an hour is worth, I can start to judge whether the choice I'm making is the best one, opportunity cost included.
 
 That's why I built [Time Worth](/time-worth/) (the site is in Chinese). It's a web page with three boxes to fill in: your income, your working hours and your commute. It works out roughly what an hour of your time is worth, and you can then hold that up against the things you want to buy or do.
+
+<figure class="shot">
+  <a href="/time-worth/"><img src="/time-worth/cover.webp" alt="Time Worth screenshot: a day split into work, commuting, meals, sleep and free time" width="1400" height="594" /></a>
+  <figcaption><a href="/time-worth/">Fill in three boxes and see what your hour is worth (in Chinese) →</a></figcaption>
+</figure>
 
 ## Know the price first, then decide what to trade it for
 

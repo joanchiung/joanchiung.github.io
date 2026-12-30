@@ -12,6 +12,7 @@ const posts = defineCollection({
     lang: z.enum(['zh', 'en']).default('zh'),
     draft: z.boolean().default(false),   // true = dev only, excluded from build
     featured: z.boolean().default(false), // true = pinned on Writing page
+    thumb: z.string().optional(),          // small square image on the home card
     order: z.number().default(0),          // featured sort, higher first (ignored otherwise)
   }),
 });
