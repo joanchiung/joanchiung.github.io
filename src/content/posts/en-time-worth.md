@@ -16,7 +16,7 @@ That's why I built [Time Worth](/time-worth/) (the site is in Chinese). It's a w
 
 <figure class="shot">
   <a class="shot-img" href="/time-worth/" target="_blank" rel="noopener"><img src="/time-worth/cover.webp" alt="Time Worth screenshot: a day split into work, commuting, meals, sleep and free time" width="1400" height="594" /></a>
-  <a class="btn" href="/time-worth/" target="_blank" rel="noopener">Work out what your hour is worth ↗</a>
+  <a class="btn" href="/time-worth/" target="_blank" rel="noopener">Try it ↗</a>
 </figure>
 
 ## Know the price first, then decide what to trade it for
